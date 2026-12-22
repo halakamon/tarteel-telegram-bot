@@ -171,6 +171,11 @@ npx wrangler deploy
 
 ---
 
+#توقف البوت بسبب التعليمة RUN فبينمسح الرابط 
+#الحل 
+npm run webhook:set
+npm run webhook:info 
+
 ## 🙏 شكر وتقدير
 
 - [AlQuran Cloud](https://alquran.cloud) لواجهة القرآن الكريم

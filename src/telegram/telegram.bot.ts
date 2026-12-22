@@ -78,7 +78,7 @@ const mainMenu = () =>
     .text("📖 القرآن الكريم", "quran")
     .text("🤍 الأذكار", "azkar")
     .row()
-    .text("👥 الحلقات", "circles")
+    // .text("👥 الحلقات", "circles")
     .text("🕌 مواقيت الصلاة", "prayer")
     .row()
     .text("⚙️ المساعدة", "help");
@@ -97,7 +97,7 @@ const azkarMenu = () =>
 
 bot.command("start", async (ctx) => {
   await ctx.reply(
-    "أهلاً بك في ترتيل 🌿\n\nرفيقك للقرآن الكريم والأذكار والحلقات.\n\nاختر الخدمة التي تريدها:",
+    "أهلاً بك في ترتيل 🌿\n\nرفيقك للقرآن الكريم والأذكار .\n\nاختر الخدمة التي تريدها:",
     { reply_markup: mainMenu() },
   );
 });
@@ -368,9 +368,9 @@ bot.callbackQuery(
 
 /* ---------- الحلقات (لسا قريباً) ---------- */
 
-bot.callbackQuery("circles", async (ctx) => {
-  await ctx.answerCallbackQuery("الحلقات - قريباً");
-});
+// bot.callbackQuery("circles", async (ctx) => {
+//   await ctx.answerCallbackQuery("الحلقات - قريباً");
+// });
 
 /* ---------- تشغيل وإيقاف ---------- */
 
